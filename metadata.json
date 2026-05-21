@@ -1,0 +1,9 @@
+{
+  "name": "LeagenJ Outbound Suite",
+  "description": "Multi-channel lead generation, inbound management, content generation, and metrics workspace powered by AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
